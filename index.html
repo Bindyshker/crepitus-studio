@@ -3,11 +3,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Crepitus Studio — 3D-модели для Minecraft</title>
+    <title>Crepitus Studio — индивидуальная разработка 3D-моделей для Minecraft</title>
+    <meta name="description" content="Crepitus Studio — индивидуальная разработка 3D-моделей, персонажей, брони, скинов, текстур, анимаций и контента для Figura в Minecraft. Работа по техническому заданию.">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="ru_RU">
+    <meta property="og:title" content="Crepitus Studio — 3D-модели, текстуры и анимации для Minecraft">
+    <meta property="og:description" content="Индивидуальная разработка 3D-моделей персонажей, брони, предметов, скинов, анимаций и контента для Figura в Minecraft.">
+    <meta property="og:image" content="assets/hero/hero-01.jpg">
     <link rel="icon" type="image/png" href="resurses/favicon.png">
     <link rel="stylesheet" href="style.css">
     <script>
-        /* Инициализация темы ДО первой отрисовки — иначе будет "вспышка" */
+        /* Инициализация темы ДО первой отрисовки — без мерцания */
         (function () {
             var saved = localStorage.getItem('theme') || 'dark';
             document.documentElement.setAttribute('data-theme', saved);
@@ -20,208 +26,358 @@
 <div class="page-wrapper">
 
     <!-- ВЕРХНЯЯ ПАНЕЛЬ: НАВИГАЦИЯ + ПЕРЕКЛЮЧАТЕЛЬ ТЕМЫ -->
-    <nav class="topbar">
+    <nav class="topbar" aria-label="Основная навигация">
         <ul class="topbar-nav">
-            <li><a href="#about">О студии</a></li>
             <li><a href="#portfolio">Портфолио</a></li>
-            <li><a href="#services">Услуги</a></li>
+            <li><a href="#services">Услуги и цены</a></li>
+            <li><a href="#workflow">Порядок работы</a></li>
+            <li><a href="#about">О студии</a></li>
             <li><a href="#contacts">Контакты</a></li>
         </ul>
-        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Сменить тему">
-            <span class="theme-icon" data-icon="sun">☀️</span>
-            <span class="theme-icon" data-icon="moon">🌙</span>
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Сменить тему оформления">
+            <span class="theme-icon" data-icon="sun" aria-hidden="true">☀️</span>
+            <span class="theme-icon" data-icon="moon" aria-hidden="true">🌙</span>
         </button>
     </nav>
 
-    <!-- ШАПКА -->
-    <header class="site-header">
+    <!-- ШАПКА-КАРУСЕЛЬ С ЧИСТЫМИ РЕНДЕРАМИ (БЕЗ ТЕКСТА ПОВЕРХ КАРТИНКИ) -->
+    <section class="hero-banner" id="hero-carousel" aria-label="Витрина рендеров Crepitus Studio">
+        <div class="hero-slides" aria-live="polite">
+            <div class="hero-slide is-active">
+                <img src="assets/hero/hero-01.jpg" alt="3D-рендер персонажа Crepitus Studio у готического окна с осенней листвой" fetchpriority="high">
+            </div>
+        </div>
+
+        <button type="button" class="hero-arrow hero-arrow--prev" data-hero-prev hidden aria-label="Предыдущий рендер">◀</button>
+        <button type="button" class="hero-arrow hero-arrow--next" data-hero-next hidden aria-label="Следующий рендер">▶</button>
+
+        <div class="hero-carousel-bar" hidden>
+            <div class="hero-dots" role="tablist" aria-label="Переключение рендеров в шапке"></div>
+        </div>
+    </section>
+
+    <!-- ФИРМЕННЫЙ БЛОК ЛОГОТИПА НА СТЫКЕ МЕЖДУ ШАПКОЙ И КОНТЕНТОМ -->
+    <header class="site-header brand-seam">
         <div class="header-inner">
             <span class="header-title">Crepitus</span>
-            <img src="resurses/logo.png" alt="Logo" class="logo-img">
+            <img src="resurses/logo.png" alt="Логотип Crepitus Studio" class="logo-img">
             <span class="header-title">Studio</span>
         </div>
     </header>
 
     <!-- ОСНОВНОЙ КОНТЕНТ -->
-    <div class="container">
+    <main class="container">
 
-        <section class="top-info">
-            <p class="subtitle">3D-модели для Minecraft</p>
-            <div class="badge">Индивидуальный предприниматель · Армения</div>
+        <!-- ПЕРВЫЙ ЭКРАН: ПОЗИЦИОНИРОВАНИЕ И ОСНОВНЫЕ ДЕЙСТВИЯ -->
+        <section class="top-info" aria-label="О предложении студии">
+            <h1 class="hero-heading">3D-модели, текстуры и анимации для Minecraft на заказ</h1>
 
             <div class="hero-cta">
-                <a href="#" class="btn btn-hero">Оплатить заказ</a>
-                <p class="payment-note">
-                    Оплата через ЮKassa. Принимаются карты РФ и других стран.
-                </p>
+                <div class="cta-stack">
+                    <a href="payment.html" class="btn btn-hero">Оплатить заказ</a>
+                    <a href="#contacts" class="btn btn-secondary btn-hero-sub">Обсудить заказ</a>
+                </div>
             </div>
         </section>
 
-        <section id="about">
-            <h2>О студии</h2>
-            <p class="about-text">
-                Создаю кастомные 3D-модели, скины, аксессуары и анимации для Minecraft.
-                Работаю с Blockbench.
-                Заказы принимаю через Telegram и Discord.
-            </p>
-        </section>
-
+        <!-- ПОРТФОЛИО: 2 КАТАЛОГА С ДОСОК PINTEREST + ССЫЛКА НА SKETCHFAB -->
         <section id="portfolio">
             <h2>Портфолио</h2>
-            <div class="portfolio-placeholder">
-                <div>Скоро здесь будут работы</div>
-                <div>Скоро здесь будут работы</div>
-                <div>Скоро здесь будут работы</div>
-                <div>Скоро здесь будут работы</div>
-                <div>Скоро здесь будут работы</div>
-                <div>Скоро здесь будут работы</div>
+
+            <div class="portfolio-filters" id="portfolio-filters" role="toolbar" aria-label="Фильтры портфолио"></div>
+
+            <div id="portfolio-boards" class="portfolio-boards">
+                <noscript>
+                    <p class="price-note-final">
+                        Для просмотра каруселей портфолио включите JavaScript.
+                        Работы также доступны на
+                        <a href="https://ru.pinterest.com/bildyboy/crepitusstudio/" target="_blank" rel="noopener noreferrer">Pinterest (CrepitusStudio)</a>,
+                        <a href="https://ru.pinterest.com/bildyboy/armor/" target="_blank" rel="noopener noreferrer">Pinterest (Armor)</a>
+                        и <a href="https://sketchfab.com/binndi999/models" target="_blank" rel="noopener noreferrer">Sketchfab</a>.
+                    </p>
+                </noscript>
             </div>
-            <p class="portfolio-note">
-                Полное портфолио — на <a href="https://sketchfab.com/binndi999" target="_blank">Sketchfab</a>.
-            </p>
+
+            <div class="portfolio-sources-bar">
+                <span>Площадки с работами автора:</span>
+                <a href="https://ru.pinterest.com/bildyboy/crepitusstudio/" target="_blank" rel="noopener noreferrer">Pinterest · CrepitusStudio ↗</a>
+                <a href="https://ru.pinterest.com/bildyboy/armor/" target="_blank" rel="noopener noreferrer">Pinterest · Armor ↗</a>
+                <a href="https://ru.pinterest.com/bildyboy/other/" target="_blank" rel="noopener noreferrer">Pinterest · Other ↗</a>
+                <a href="https://sketchfab.com/binndi999/models" target="_blank" rel="noopener noreferrer">Sketchfab · 3D-модели ↗</a>
+                <a href="https://www.patreon.com/c/BiNdi_" target="_blank" rel="noopener noreferrer">Patreon ↗</a>
+            </div>
         </section>
 
+        <!-- УСЛУГИ И ЦЕНЫ (ОСНОВНЫЕ ТАРИФЫ ОТКРЫТЫ СРАЗУ) -->
         <section id="services">
             <h2>Услуги и цены</h2>
 
-            <details class="services-block">
-                <summary>Посмотреть услуги и цены</summary>
+            <div class="services-grid services-grid--visible">
 
-                <div class="services-grid">
+                <article class="service-card">
+                    <h3>🧍‍♂️ Minecraft-скины</h3>
+                    <p class="service-desc">Индивидуальные скины персонажей в классическом и повышенном разрешении.</p>
+                    <ul>
+                        <li>Minecraft-скин <strong>250 ₽</strong></li>
+                        <li>Текстуры ×32 <strong>+80 ₽</strong></li>
+                    </ul>
+                </article>
 
-                    <div class="service-card">
-                        <h3>🧍‍♂️ Скины</h3>
-                        <ul>
-                            <li>Скин — <strong>250 ₽</strong></li>
-                            <li>Текстуры x32 — <strong>+80 ₽</strong></li>
-                        </ul>
+                <article class="service-card">
+                    <h3>🛡 Модели брони</h3>
+                    <p class="service-desc">Кастомные комплекты брони и экипировки с бесплатными иконками для инвентаря.</p>
+                    <ul>
+                        <li>Модель брони <strong>250 ₽</strong></li>
+                        <li>Текстуры ×32 <strong>+80 ₽</strong></li>
+                        <li>Инвентарные текстуры брони <strong>Бесплатно</strong></li>
+                    </ul>
+                </article>
+
+                <article class="service-card">
+                    <h3>🗡 Модели предметов</h3>
+                    <p class="service-desc">Оружие, инструменты, аксессуары и декоративные предметы для модов и ресурспаков.</p>
+                    <ul>
+                        <li>Модель предмета <strong>150–400 ₽</strong></li>
+                        <li>Анимации предметов <strong>100–250 ₽</strong></li>
+                        <li>Текстуры ×32 <strong>+80 ₽</strong></li>
+                    </ul>
+                </article>
+
+                <article class="service-card">
+                    <h3>🐾 Животные и персонажи</h3>
+                    <p class="service-desc">Авторские 3D-модели существ, питомцев, NPC и игровых персонажей с анимациями.</p>
+                    <ul>
+                        <li>Модель персонажа / животного <strong>400–1 000 ₽</strong></li>
+                        <li>Анимации персонажей <strong>от 100 ₽</strong></li>
+                        <li>Текстуры ×32 <strong>+150 ₽</strong></li>
+                    </ul>
+                </article>
+
+                <article class="service-card">
+                    <h3>👹 Боссы и крупные модели</h3>
+                    <p class="service-desc">Сложные многосоставные боссы, техника и крупные существа для серверов и модов.</p>
+                    <ul>
+                        <li>Крупная модель / босс <strong>1 000–4 000 ₽</strong></li>
+                        <li>Анимации <strong>от 100 ₽</strong></li>
+                        <li>Текстуры ×32 <strong>+200 ₽</strong></li>
+                    </ul>
+                </article>
+
+                <article class="service-card">
+                    <h3>💫 Контент для Figura</h3>
+                    <p class="service-desc">Персонажные модели, эмоции, танцы и Lua-скрипты под модификацию Figura.</p>
+                    <ul>
+                        <li>Модели для Figura <strong>от 600 ₽</strong></li>
+                        <li>Анимации <strong>от 100 ₽</strong></li>
+                        <li>Танцы и эмоции Figura <strong>от 400 ₽</strong></li>
+                        <li>Скрипты Figura <strong>100–1 000 ₽</strong></li>
+                    </ul>
+                </article>
+
+            </div>
+
+            <!-- РАСКРЫВАЮЩИЙСЯ БЛОК ДЛЯ ДОПОЛНИТЕЛЬНЫХ ТАРИФОВ И ПРАВОК -->
+            <details class="services-block services-addons">
+                <summary>Дополнительные услуги, текстуры ×32 и правки</summary>
+                <div class="services-addons-body">
+                    <div class="services-grid services-grid--two">
+                        <article class="service-card">
+                            <h3>🎨 Текстуры ×32 и инвентарь</h3>
+                            <ul>
+                                <li>Текстуры ×32 для скинов <strong>+80 ₽</strong></li>
+                                <li>Текстуры ×32 для брони <strong>+80 ₽</strong></li>
+                                <li>Текстуры ×32 для предметов <strong>+80 ₽</strong></li>
+                                <li>Текстуры ×32 для персонажей <strong>+150 ₽</strong></li>
+                                <li>Текстуры ×32 для крупных моделей <strong>+200 ₽</strong></li>
+                                <li>Инвентарные текстуры брони <strong>Бесплатно</strong></li>
+                                <li>Отдельная текстура для инвентаря <strong>30 ₽</strong></li>
+                                <li>Отдельная текстура инвентаря ×32 <strong>+30 ₽</strong></li>
+                            </ul>
+                        </article>
+
+                        <article class="service-card">
+                            <h3>🛠 Правки и нестандартные задачи</h3>
+                            <ul>
+                                <li>Правки по модели <strong>50 ₽</strong></li>
+                            </ul>
+                            <p class="service-subnote">
+                                Если правок много или они сильно отличаются от согласованного ТЗ — стоимость
+                                может составить до половины первоначальной цены или полной стоимости модели,
+                                если требуется переработка с нуля.
+                            </p>
+                            <p class="service-subnote">
+                                Если вы не нашли нужную позицию в списке — напишите, индивидуальные задачи
+                                обсуждаются отдельно.
+                            </p>
+                        </article>
                     </div>
-
-                    <div class="service-card">
-                        <h3>🛡 Броня</h3>
-                        <ul>
-                            <li>Броня — <strong>250 ₽</strong></li>
-                            <li>Текстуры x32 — <strong>+80 ₽</strong></li>
-                            <li>Текстуры для инвентаря — <strong>бесплатно</strong></li>
-                        </ul>
-                    </div>
-
-                    <div class="service-card">
-                        <h3>🗡 Модели предметов</h3>
-                        <ul>
-                            <li>Модель — <strong>150–400 ₽</strong></li>
-                            <li>Анимации — <strong>100–250 ₽</strong></li>
-                            <li>Текстуры x32 — <strong>+80 ₽</strong></li>
-                        </ul>
-                    </div>
-
-                    <div class="service-card">
-                        <h3>🐾 Модели животных / персонажей</h3>
-                        <ul>
-                            <li>Модель — <strong>400–1000 ₽</strong></li>
-                            <li>Анимации — <strong>от 100 ₽</strong></li>
-                            <li>Текстуры x32 — <strong>+150 ₽</strong></li>
-                        </ul>
-                    </div>
-
-                    <div class="service-card">
-                        <h3>👹 Боссы / крупные модели</h3>
-                        <ul>
-                            <li>Модель — <strong>1000–4000 ₽</strong></li>
-                            <li>Анимации — <strong>от 100 ₽</strong></li>
-                            <li>Текстуры x32 — <strong>+200 ₽</strong></li>
-                        </ul>
-                    </div>
-
-                    <div class="service-card">
-                        <h3>💫 Figura</h3>
-                        <ul>
-                            <li>Модели — <strong>от 600 ₽ и выше</strong></li>
-                            <li>Анимации — <strong>от 100 ₽</strong></li>
-                            <li>Танцы/эмоции — <strong>от 400 ₽</strong></li>
-                            <li>Скрипты — <strong>100–1000 ₽</strong></li>
-                        </ul>
-                    </div>
-
-                    <div class="service-card">
-                        <h3>🎨 Текстуры для инвентаря</h3>
-                        <ul>
-                            <li>Текстура — <strong>30 ₽</strong></li>
-                            <li>Текстуры x32 — <strong>+30 ₽</strong></li>
-                        </ul>
-                    </div>
-
-                    <div class="service-card">
-                        <h3>🛠 Правки</h3>
-                        <ul>
-                            <li>Правки по модели — <strong>50 ₽</strong></li>
-                        </ul>
-                    </div>
-
                 </div>
-
-                <p class="price-note-final">
-                    Если правок много или они сильно отличаются от ТЗ — цена может составить до половины
-                    первоначальной цены или полной стоимости модели, если нужно переделывать с нуля.
-                </p>
-
-                <p class="price-note-final">
-                    Если не нашли интересующий вас товар — напишите, что-нибудь придумаем.
-                    Цены можем фиксировать в зависимости от работы.
-                </p>
-
             </details>
+
+            <div class="price-note-final">
+                Представленный перечень услуг и тарифов носит ознакомительный характер. Окончательная
+                стоимость, сроки и объём работ определяются индивидуально после согласования технического
+                задания. Возможно выполнение работ, не представленных в стандартном перечне услуг.
+            </div>
         </section>
 
+        <!-- ПОРЯДОК РАБОТЫ -->
+        <section id="workflow">
+            <h2>Порядок работы</h2>
+
+            <ol class="workflow-grid">
+                <li class="workflow-step">
+                    <span class="step-num">01</span>
+                    <div class="workflow-body">
+                        <h3>Обсуждение</h3>
+                        <p>Клиент связывается с исполнителем и предоставляет описание необходимой работы, референсы и технические требования.</p>
+                    </div>
+                </li>
+                <li class="workflow-step">
+                    <span class="step-num">02</span>
+                    <div class="workflow-body">
+                        <h3>Согласование</h3>
+                        <p>Стороны определяют объём работы, итоговую стоимость, сроки выполнения, формат файлов и условия оплаты.</p>
+                    </div>
+                </li>
+                <li class="workflow-step">
+                    <span class="step-num">03</span>
+                    <div class="workflow-body">
+                        <h3>Оплата</h3>
+                        <p>Клиент оплачивает согласованную сумму в соответствии с договорённостями после подтверждения ТЗ.</p>
+                    </div>
+                </li>
+                <li class="workflow-step">
+                    <span class="step-num">04</span>
+                    <div class="workflow-body">
+                        <h3>Разработка</h3>
+                        <p>Исполнитель создаёт цифровой контент согласно согласованному техническому заданию.</p>
+                    </div>
+                </li>
+                <li class="workflow-step">
+                    <span class="step-num">05</span>
+                    <div class="workflow-body">
+                        <h3>Передача результата</h3>
+                        <p>Готовые файлы передаются в электронном виде через согласованный канал связи (Telegram, Discord или Email).</p>
+                    </div>
+                </li>
+            </ol>
+
+            <div class="delivery-banner">
+                <strong>Формат передачи:</strong> все результаты работы являются цифровыми файлами и передаются
+                исключительно в электронном виде. Физическая доставка не предусмотрена.
+            </div>
+        </section>
+
+        <!-- О СТУДИИ -->
+        <section id="about">
+            <h2>О студии</h2>
+            <div class="about-copy about-copy--single">
+                <p class="about-text">
+                    <strong>Crepitus Studio</strong> — коммерческий бренд индивидуального исполнителя
+                    (ИП Андреев Дмитрий Андреевич, Республика Армения). Все работы создаются лично
+                    в Blockbench по индивидуальному техническому заданию — сайт не является интернет-магазином готовых товаров.
+                </p>
+                <p class="about-text">
+                    Направления работы: 3D-модели персонажей, существ и боссов, Minecraft-скины,
+                    броня, предметы и аксессуары, текстуры, анимации, модели, эмоции и скрипты для Figura,
+                    а также подготовка моделей для Minecraft-модификаций.
+                </p>
+            </div>
+        </section>
+
+        <!-- КОНТАКТЫ -->
         <section id="contacts">
             <h2>Контакты</h2>
             <div class="contact-grid">
-                <a href="https://t.me/Binndi" target="_blank" class="contact-item">
+                <a href="https://t.me/Binndi" target="_blank" rel="noopener noreferrer" class="contact-item">
                     <div class="label">Telegram</div>
                     <div class="value">@Binndi</div>
+                    <div class="contact-hint">Написать в Telegram ↗</div>
                 </a>
-                <div class="contact-item">
+                <button type="button" class="contact-item contact-item--btn" data-copy="binndi999@gmail.com" aria-label="Скопировать Email binndi999@gmail.com">
                     <div class="label">Email</div>
                     <div class="value">binndi999@gmail.com</div>
-                </div>
-                <div class="contact-item">
+                    <div class="contact-hint">Нажмите, чтобы скопировать</div>
+                </button>
+                <button type="button" class="contact-item contact-item--btn" data-copy="BiNdi_" aria-label="Скопировать ник Discord BiNdi_">
                     <div class="label">Discord</div>
                     <div class="value">BiNdi_</div>
-                </div>
+                    <div class="contact-hint">Нажмите, чтобы скопировать</div>
+                </button>
             </div>
         </section>
 
-        <footer>
-            <div class="footer-links">
-                <a href="https://www.patreon.com/c/BiNdi_" target="_blank">Patreon</a>
-                <a href="https://boosty.to/bindi" target="_blank">Boosty</a>
-                <a href="https://x.com/Binndi999" target="_blank">X (Twitter)</a>
-                <a href="https://ru.pinterest.com/bildyboy/" target="_blank">Pinterest</a>
-                <a href="https://sketchfab.com/binndi999" target="_blank">Sketchfab</a>
+        <!-- ПОДВАЛ: СОЦСЕТИ, РЕКВИЗИТЫ ИП, ПРАВОВЫЕ ДОКУМЕНТЫ -->
+        <footer id="legal">
+            <div class="footer-links" aria-label="Творческие площадки и соцсети">
+                <a href="https://www.patreon.com/c/BiNdi_" target="_blank" rel="noopener noreferrer">Patreon</a>
+                <a href="https://boosty.to/bindi" target="_blank" rel="noopener noreferrer">Boosty</a>
+                <a href="https://x.com/Binndi999" target="_blank" rel="noopener noreferrer">X (Twitter)</a>
+                <a href="https://ru.pinterest.com/bildyboy/" target="_blank" rel="noopener noreferrer">Pinterest</a>
+                <a href="https://sketchfab.com/binndi999/models" target="_blank" rel="noopener noreferrer">Sketchfab</a>
             </div>
 
             <div class="legal">
-                <p><span>Наименование:</span> ИП Андреев Дмитрий Андреевич</p>
-                <p><span>Название студии:</span> Crepitus Studio</p>
+                <h2 class="legal-heading">Реквизиты исполнителя</h2>
+                <p><span>Полное наименование:</span> ИП Андреев Дмитрий Андреевич</p>
+                <p><span>Коммерческое наименование:</span> Crepitus Studio</p>
+                <p><span>Страна регистрации:</span> Республика Армения</p>
                 <p><span>Налоговый номер (ՀՎՀՀ):</span> 778777676</p>
                 <p><span>Регистрационный номер ИП:</span> 20409949, 286.1611907</p>
-                <p><span>Адрес:</span> Армения, г. Гюмри, ул. Ширакаци, 15, кв. 3</p>
-                <p><span>Email:</span> binndi999@gmail.com</p>
+                <p><span>Зарегистрированный адрес:</span> Армения, г. Гюмри, ул. Ширакаци, 15, кв. 3</p>
+                <p>
+                    <span>Email:</span>
+                    <button type="button" class="inline-copy" data-copy="binndi999@gmail.com" title="Нажмите, чтобы скопировать почту">binndi999@gmail.com</button>
+                    · <span>Telegram:</span>
+                    <a href="https://t.me/Binndi" target="_blank" rel="noopener noreferrer">@Binndi</a>
+                </p>
             </div>
 
-            <div class="footer-legal-links">
-                <a href="#">Политика конфиденциальности</a>
-                <a href="#">Условия оказания услуг</a>
-            </div>
+            <nav class="footer-legal-links" aria-label="Разделы и правовая документация">
+                <a href="index.html" class="is-current" aria-current="page">Главная</a>
+                <a href="offer.html">Условия оказания услуг</a>
+                <a href="refund.html">Отмена и возврат</a>
+                <a href="privacy-policy.html">Политика конфиденциальности</a>
+                <a href="payment.html">Оплата заказа</a>
+            </nav>
 
-            <p class="copyright">© 2026 Crepitus Studio. Все права защищены.</p>
+            <p class="copyright">© 2026 Crepitus Studio · ИП Андреев Дмитрий Андреевич. Все права защищены.</p>
         </footer>
 
+    </main>
+</div>
+
+<!-- МОДАЛЬНОЕ ОКНО ПРОСМОТРА РАБОТЫ -->
+<div class="work-modal" id="work-modal" role="dialog" aria-modal="true" aria-labelledby="work-modal-title" hidden>
+    <div class="work-modal-backdrop" data-modal-close></div>
+    <div class="work-modal-dialog">
+        <div class="work-modal-top">
+            <div>
+                <h3 id="work-modal-title" data-modal-title>Работа</h3>
+                <p class="work-modal-meta" data-modal-meta></p>
+            </div>
+            <button type="button" class="modal-close" data-modal-close aria-label="Закрыть окно">✕</button>
+        </div>
+
+        <div class="work-modal-stage">
+            <button type="button" class="modal-nav modal-nav--prev" data-modal-prev aria-label="Предыдущая работа">◀</button>
+            <div class="work-modal-media" data-modal-media></div>
+            <button type="button" class="modal-nav modal-nav--next" data-modal-next aria-label="Следующая работа">▶</button>
+        </div>
+
+        <div class="work-modal-bottom">
+            <p class="work-modal-desc" data-modal-desc></p>
+            <div class="work-modal-actions">
+                <button type="button" class="btn btn-sm" data-modal-3d hidden>Открыть 3D-просмотр</button>
+                <a href="https://ru.pinterest.com/bildyboy/" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-secondary" data-modal-link>Открыть публикацию ↗</a>
+            </div>
+        </div>
     </div>
 </div>
 
 <script>
-    /* Переключение темы — ОДИН блок, без дубликатов */
+    /* Переключение темы */
     (function () {
         var btn = document.getElementById('theme-toggle');
         if (!btn) return;
@@ -234,6 +390,8 @@
     })();
 </script>
 
+<script src="data/portfolio-data.js"></script>
+<script src="portfolio.js"></script>
 <script src="fire.js"></script>
 
 </body>

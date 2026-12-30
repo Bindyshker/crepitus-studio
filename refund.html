@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Условия отмены заказа и возврата средств — Crepitus Studio</title>
+    <meta name="description" content="Порядок отмены индивидуального заказа и возврата денежных средств в Crepitus Studio.">
+    <link rel="icon" type="image/png" href="resurses/favicon.png">
+    <link rel="stylesheet" href="style.css">
+    <script>
+        (function () {
+            var saved = localStorage.getItem('theme') || 'dark';
+            document.documentElement.setAttribute('data-theme', saved);
+        })();
+    </script>
+</head>
+<body>
+<canvas id="fire-bg" class="fire-bg" aria-hidden="true"></canvas>
+
+<div class="page-wrapper">
+
+    <nav class="topbar" aria-label="Основная навигация">
+        <ul class="topbar-nav">
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="payment.html">Оплата заказа</a></li>
+            <li><a href="offer.html">Условия услуг</a></li>
+            <li><a href="refund.html" class="is-current" aria-current="page">Отмена и возврат</a></li>
+            <li><a href="privacy-policy.html">Конфиденциальность</a></li>
+        </ul>
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Сменить тему">
+            <span class="theme-icon" data-icon="sun" aria-hidden="true">☀️</span>
+            <span class="theme-icon" data-icon="moon" aria-hidden="true">🌙</span>
+        </button>
+    </nav>
+
+    <header class="site-header site-header--compact">
+        <div class="header-inner">
+            <span class="header-title">Crepitus</span>
+            <a href="index.html" aria-label="Crepitus Studio — на главную">
+                <img src="resurses/logo.png" alt="Логотип Crepitus Studio" class="logo-img">
+            </a>
+            <span class="header-title">Studio</span>
+        </div>
+    </header>
+
+    <main class="container">
+        <article class="legal-doc">
+            <header class="doc-hero">
+                <span class="badge">Правовая документация · Редакция от 30.12.2026</span>
+                <h1>Условия отмены заказа и возврата средств</h1>
+                <p class="doc-lead">
+                    Все работы в Crepitus Studio выполняются индивидуально по согласованному техническому
+                    заданию. Ниже описан прозрачный порядок отмены заказа и рассмотрения обращений о возврате
+                    средств с учётом фактически выполненного объёма работ.
+                </p>
+            </header>
+
+            <section class="legal-clause">
+                <h2>1. Общие принципы</h2>
+                <p>
+                    Crepitus Studio (ИП Андреев Дмитрий Андреевич) не устанавливает безусловный запрет на
+                    возврат денежных средств. Каждое обращение рассматривается индивидуально с учётом стадии
+                    выполнения заказа, фактически затраченного времени исполнителя и обязательных требований
+                    применимого законодательства. Настоящие условия не ограничивают обязательные права заказчиков,
+                    предусмотренные законом.
+                </p>
+            </section>
+
+            <section class="legal-clause">
+                <h2>2. Ситуации, подлежащие рассмотрению для возврата</h2>
+
+                <h3>2.1. Ошибочный или повторный платёж</h3>
+                <p>
+                    Если оплата была совершена по ошибке (например, без согласованного заказа, на неверную сумму
+                    либо списана повторно за один и тот же заказ), после подтверждения факта ошибочного или
+                    дублирующего платежа возвращается излишне или ошибочно уплаченная сумма в полном объёме.
+                </p>
+
+                <h3>2.2. Отмена заказа до начала работы</h3>
+                <p>
+                    Если заказчик уведомляет об отмене заказа до момента, когда исполнитель фактически приступил
+                    к созданию модели, текстур, анимаций или скриптов, уплаченная сумма подлежит возврату
+                    за вычетом невозвратных комиссий платёжных систем (если такие комиссии были удержаны
+                    при проведении транзакции и не возвращаются платёжным провайдером).
+                </p>
+
+                <h3>2.3. Отмена заказа после начала работы</h3>
+                <p>
+                    Если разработка уже начата, стороны фиксируют фактически выполненный объём работ
+                    (промежуточные модели, текстуры, анимации или наработки с подтверждением в переписке).
+                    Возврату подлежит часть оплаты, пропорциональная невыполненному объёму заказа,
+                    с учётом фактически затраченного труда исполнителя на уже выполненные этапы.
+                </p>
+
+                <h3>2.4. Несоответствие результата согласованному техническому заданию</h3>
+                <p>
+                    Если переданный результат имеет существенные расхождения с изначально согласованным
+                    техническим заданием, заказчик вправе указать конкретные несоответствия. Исполнитель
+                    бесплатно устраняет подтверждённые расхождения с ТЗ в согласованный срок. Если устранение
+                    несоответствий невозможно, стороны согласовывают соразмерное уменьшение стоимости
+                    (частичный возврат) либо полный возврат уплаченной суммы.
+                </p>
+
+                <h3>2.5. Невозможность завершения заказа исполнителем</h3>
+                <p>
+                    В случае если исполнитель по объективным причинам не может завершить согласованный заказ,
+                    заказчик уведомляется незамедлительно, а оплата за невыполненный объём работ возвращается
+                    в полном размере (либо полностью, если заказ не был выполнен и не передан).
+                </p>
+            </section>
+
+            <section class="legal-clause">
+                <h2>3. Порядок оформления заявки на возврат</h2>
+                <p>
+                    Для отмены заказа или запроса возврата направьте обращение на электронную почту
+                    <button type="button" class="inline-copy" data-copy="binndi999@gmail.com" title="Нажмите, чтобы скопировать почту">binndi999@gmail.com</button>
+                    (можно продублировать в Telegram <a href="https://t.me/Binndi" target="_blank" rel="noopener noreferrer">@Binndi</a>) и укажите:
+                </p>
+                <ul class="pixel-list">
+                    <li>дату и сумму платежа, а также документ/чек или идентификатор операции (при наличии);</li>
+                    <li>краткое описание заказа и причину обращения (ошибка платежа, отмена, несоответствие ТЗ);</li>
+                    <li>контакт для обратной связи.</li>
+                </ul>
+                <p>
+                    Обращения рассматриваются исполнителем в разумный срок (как правило, в течение 3–5 рабочих дней).
+                    Возврат согласованной суммы производится тем же способом, которым была осуществлена оплата
+                    (при оплате банковской картой через платёжный сервис — на ту же карту, с учётом банковских
+                    сроков зачисления).
+                </p>
+            </section>
+
+            <section class="legal-clause">
+                <h2>4. Контакты и реквизиты исполнителя</h2>
+                <p>
+                    ИП Андреев Дмитрий Андреевич (Crepitus Studio) · Республика Армения · ՀՎՀՀ 778777676 ·
+                    Рег. № 20409949, 286.1611907 · Адрес: Армения, г. Гюмри, ул. Ширакаци, 15, кв. 3 ·
+                    Email: <button type="button" class="inline-copy" data-copy="binndi999@gmail.com" title="Нажмите, чтобы скопировать почту">binndi999@gmail.com</button> ·
+                    Telegram: <a href="https://t.me/Binndi" target="_blank" rel="noopener noreferrer">@Binndi</a>.
+                </p>
+            </section>
+        </article>
+
+        <footer>
+            <nav class="footer-legal-links" aria-label="Разделы и правовая документация">
+                <a href="index.html">Главная</a>
+                <a href="offer.html">Условия оказания услуг</a>
+                <a href="refund.html" class="is-current" aria-current="page">Отмена и возврат</a>
+                <a href="privacy-policy.html">Политика конфиденциальности</a>
+                <a href="payment.html">Оплата заказа</a>
+            </nav>
+            <p class="copyright">© 2026 Crepitus Studio · ИП Андреев Дмитрий Андреевич</p>
+        </footer>
+    </main>
+</div>
+
+<script>
+    (function () {
+        var btn = document.getElementById('theme-toggle');
+        if (!btn) return;
+        btn.addEventListener('click', function () {
+            var current = document.documentElement.getAttribute('data-theme') || 'dark';
+            var next = current === 'dark' ? 'light' : 'dark';
+            document.documentElement.setAttribute('data-theme', next);
+            localStorage.setItem('theme', next);
+        });
+    })();
+</script>
+<script src="portfolio.js"></script>
+<script src="fire.js"></script>
+</body>
+</html>

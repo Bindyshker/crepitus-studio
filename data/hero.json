@@ -1,0 +1,10 @@
+{
+  "autoplayMs": 6000,
+  "slides": [
+    {
+      "image": "assets/hero/hero-01.jpg",
+      "alt": "3D-рендер персонажа Crepitus Studio у готического окна с осенней листвой",
+      "caption": ""
+    }
+  ]
+}

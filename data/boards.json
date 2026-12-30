@@ -1,0 +1,36 @@
+{
+  "pinterestUsername": "bildyboy",
+  "pinterestProfileUrl": "https://ru.pinterest.com/bildyboy/",
+  "sketchfabUsername": "binndi999",
+  "sketchfabProfileUrl": "https://sketchfab.com/binndi999/models",
+  "sketchfabSyncEnabled": false,
+  "boards": [
+    {
+      "key": "characters",
+      "title": "Модели персонажей",
+      "subtitle": "",
+      "pinterestSlug": "crepitusstudio",
+      "pinterestBoardName": "CrepitusStudio",
+      "pinterestBoardIdEnv": "PINTEREST_BOARD_CHARACTERS_ID",
+      "pinterestUrl": "https://ru.pinterest.com/bildyboy/crepitusstudio/"
+    },
+    {
+      "key": "armor",
+      "title": "Броня",
+      "subtitle": "",
+      "pinterestSlug": "armor",
+      "pinterestBoardName": "Armor",
+      "pinterestBoardIdEnv": "PINTEREST_BOARD_ARMOR_ID",
+      "pinterestUrl": "https://ru.pinterest.com/bildyboy/armor/"
+    },
+    {
+      "key": "other",
+      "title": "Прочее",
+      "subtitle": "",
+      "pinterestSlug": "other",
+      "pinterestBoardName": "Other",
+      "pinterestBoardIdEnv": "PINTEREST_BOARD_OTHER_ID",
+      "pinterestUrl": "https://ru.pinterest.com/bildyboy/other/"
+    }
+  ]
+}

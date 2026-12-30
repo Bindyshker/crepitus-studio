@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Политика конфиденциальности — Crepitus Studio</title>
+    <meta name="description" content="Политика конфиденциальности сайта Crepitus Studio: локальное хранилище темы, обращения по контактам и взаимодействие со сторонними платформами.">
+    <link rel="icon" type="image/png" href="resurses/favicon.png">
+    <link rel="stylesheet" href="style.css">
+    <script>
+        (function () {
+            var saved = localStorage.getItem('theme') || 'dark';
+            document.documentElement.setAttribute('data-theme', saved);
+        })();
+    </script>
+</head>
+<body>
+<canvas id="fire-bg" class="fire-bg" aria-hidden="true"></canvas>
+
+<div class="page-wrapper">
+
+    <nav class="topbar" aria-label="Основная навигация">
+        <ul class="topbar-nav">
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="payment.html">Оплата заказа</a></li>
+            <li><a href="offer.html">Условия услуг</a></li>
+            <li><a href="refund.html">Отмена и возврат</a></li>
+            <li><a href="privacy-policy.html" class="is-current" aria-current="page">Конфиденциальность</a></li>
+        </ul>
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Сменить тему">
+            <span class="theme-icon" data-icon="sun" aria-hidden="true">☀️</span>
+            <span class="theme-icon" data-icon="moon" aria-hidden="true">🌙</span>
+        </button>
+    </nav>
+
+    <header class="site-header site-header--compact">
+        <div class="header-inner">
+            <span class="header-title">Crepitus</span>
+            <a href="index.html" aria-label="Crepitus Studio — на главную">
+                <img src="resurses/logo.png" alt="Логотип Crepitus Studio" class="logo-img">
+            </a>
+            <span class="header-title">Studio</span>
+        </div>
+    </header>
+
+    <main class="container">
+        <article class="legal-doc">
+            <header class="doc-hero">
+                <span class="badge">Правовая документация · Редакция от 30.12.2026</span>
+                <h1>Политика конфиденциальности</h1>
+                <p class="doc-lead">
+                    Настоящая политика описывает, какие технические и контактные данные фактически
+                    обрабатываются при использовании сайта Crepitus Studio и обращении к исполнителю.
+                </p>
+            </header>
+
+            <section class="legal-clause">
+                <h2>1. Оператор данных</h2>
+                <p>
+                    Оператором сайта Crepitus Studio является индивидуальный предприниматель
+                    <strong>Андреев Дмитрий Андреевич</strong> (коммерческое наименование —
+                    <strong>Crepitus Studio</strong>, Республика Армения, ՀՎՀՀ 778777676,
+                    адрес: Армения, г. Гюмри, ул. Ширакаци, 15, кв. 3).
+                    Контактный Email: <button type="button" class="inline-copy" data-copy="binndi999@gmail.com" title="Нажмите, чтобы скопировать почту">binndi999@gmail.com</button>.
+                </p>
+            </section>
+
+            <section class="legal-clause">
+                <h2>2. Какие данные сайт НЕ собирает</h2>
+                <ul class="pixel-list">
+                    <li>На сайте отсутствуют регистрация пользователей, личные кабинеты и встроенные веб-формы сбора персональных данных.</li>
+                    <li>На сайте не используются сторонние рекламные трекеры, ретаргетинговые пиксели и аналитические счётчики (такие как Google Analytics или Яндекс Метрика).</li>
+                    <li>Сайт не запрашивает, не обрабатывает и не хранит номера банковских карт, сроки их действия или коды безопасности.</li>
+                </ul>
+            </section>
+
+            <section class="legal-clause">
+                <h2>3. Локальное хранилище браузера (localStorage) и cookies</h2>
+                <p>
+                    Сайт использует локальное хранилище браузера (<code>localStorage</code>) исключительно
+                    для сохранения выбранной посетителем темы оформления (ключ <code>theme</code> со значением
+                    <code>dark</code> или <code>light</code>). Эти данные хранятся только на устройстве пользователя,
+                    не передаются на сервер и не применяются для идентификации или отслеживания.
+                </p>
+                <p>
+                    Собственные рекламные или аналитические файлы cookie сайтом не устанавливаются.
+                </p>
+            </section>
+
+            <section class="legal-clause">
+                <h2>4. Хостинг и технические данные</h2>
+                <p>
+                    Статические файлы сайта размещены на платформе <strong>GitHub Pages</strong> (GitHub, Inc.).
+                    При открытии страниц серверная инфраструктура хостинга может обрабатывать стандартные
+                    технические данные HTTP-запросов (например, IP-адрес и заголовки браузера) в целях
+                    обеспечения работоспособности и безопасности сервиса в соответствии с политикой
+                    конфиденциальности GitHub.
+                </p>
+            </section>
+
+            <section class="legal-clause">
+                <h2>5. Обращения по контактам и переписка по заказам</h2>
+                <p>
+                    Когда вы самостоятельно связываетесь с исполнителем по электронной почте
+                    (<button type="button" class="inline-copy" data-copy="binndi999@gmail.com" title="Нажмите, чтобы скопировать почту">binndi999@gmail.com</button>),
+                    в Telegram (<a href="https://t.me/Binndi" target="_blank" rel="noopener noreferrer">@Binndi</a>)
+                    или в Discord (<button type="button" class="inline-copy" data-copy="BiNdi_" title="Нажмите, чтобы скопировать Discord">BiNdi_</button>),
+                    исполнитель получает только те сведения, которые вы сами предоставили в переписке
+                    (имя или никнейм, адрес электронной почты, описание заказа, референсы).
+                </p>
+                <p>
+                    Эти данные используются исключительно для обсуждения технического задания, выполнения
+                    заказа, передачи готовых файлов, расчётов и рассмотрения возможных обращений/претензий.
+                    Данные не продаются и не передаются третьим лицам, за исключением случаев, прямо
+                    предусмотренных законом или необходимых для проведения платежа.
+                </p>
+            </section>
+
+            <section class="legal-clause">
+                <h2>6. Сторонние площадки</h2>
+                <p>
+                    Сайт содержит ссылки на личные профили и площадки автора (<strong>BiNdi_</strong>)
+                    на внешних ресурсах (Pinterest, Sketchfab, Patreon, Boosty, X, Telegram), где размещены
+                    авторские работы исполнителя. При переходе по этим ссылкам обработка данных регулируется
+                    политиками конфиденциальности соответствующих сервисов.
+                    Превью работ портфолио хранятся локально на сайте, поэтому просмотр каталога не требует
+                    отправки персональных данных сторонним сервисам.
+                </p>
+            </section>
+
+            <section class="legal-clause">
+                <h2>7. Взаимодействие с платёжным шлюзом</h2>
+                <p>
+                    После подключения платёжного шлюза для приёма онлайн-платежей ввод платёжных данных
+                    и обработка транзакции будут происходить непосредственно на защищённой стороне
+                    платёжного провайдера в соответствии с его политикой конфиденциальности и стандартами
+                    безопасности платежей. Crepitus Studio получает от платёжного сервиса только информацию
+                    о статусе оплаты заказа, необходимую для подтверждения платежа и учёта.
+                </p>
+            </section>
+
+            <section class="legal-clause">
+                <h2>8. Права пользователя и связь по вопросам данных</h2>
+                <p>
+                    Вы можете в любой момент запросить уточнение или удаление переписки и контактных данных,
+                    направленных вами по электронной почте, написав на
+                    <button type="button" class="inline-copy" data-copy="binndi999@gmail.com" title="Нажмите, чтобы скопировать почту">binndi999@gmail.com</button>.
+                    Локальную настройку темы можно очистить самостоятельно через настройки браузера.
+                </p>
+            </section>
+        </article>
+
+        <footer>
+            <nav class="footer-legal-links" aria-label="Разделы и правовая документация">
+                <a href="index.html">Главная</a>
+                <a href="offer.html">Условия оказания услуг</a>
+                <a href="refund.html">Отмена и возврат</a>
+                <a href="privacy-policy.html" class="is-current" aria-current="page">Политика конфиденциальности</a>
+                <a href="payment.html">Оплата заказа</a>
+            </nav>
+            <p class="copyright">© 2026 Crepitus Studio · ИП Андреев Дмитрий Андреевич</p>
+        </footer>
+    </main>
+</div>
+
+<script>
+    (function () {
+        var btn = document.getElementById('theme-toggle');
+        if (!btn) return;
+        btn.addEventListener('click', function () {
+            var current = document.documentElement.getAttribute('data-theme') || 'dark';
+            var next = current === 'dark' ? 'light' : 'dark';
+            document.documentElement.setAttribute('data-theme', next);
+            localStorage.setItem('theme', next);
+        });
+    })();
+</script>
+<script src="portfolio.js"></script>
+<script src="fire.js"></script>
+</body>
+</html>
